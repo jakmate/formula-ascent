@@ -10,7 +10,7 @@ dependencies = [
     "geopy>=2.5.0",
     "imbalanced-learn>=0.14.2",
     "joblib>=1.6.0",
-    "lightgbm>=4.6.0",
+    "lightgbm>=4.7.0",
     "lxml>=6.1.1",
     "markupsafe<3.0.4",
     "numpy>=2.5.4",
